@@ -1,0 +1,7 @@
+.pytest_cache
+project_venv
+docs
+samples/HDFS.log
+samples/HDFS_baseline.log
+samples/HDFS_target.log
+
